@@ -1,0 +1,938 @@
+[
+    {
+        "id": 494,
+        "name": "Victini",
+        "type": ["Psychic", "Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/494.png"
+    },
+    {
+        "id": 495,
+        "name": "Snivy",
+        "type": ["Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png"
+    },
+    {
+        "id": 496,
+        "name": "Servine",
+        "type": ["Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png"
+    },
+    {
+        "id": 497,
+        "name": "Serperior",
+        "type": ["Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/497.png"
+    },
+    {
+        "id": 498,
+        "name": "Tepig",
+        "type": ["Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/498.png"
+    },
+    {
+        "id": 499,
+        "name": "Pignite",
+        "type": ["Fire", "Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png"
+    },
+    {
+        "id": 500,
+        "name": "Emboar",
+        "type": ["Fire", "Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png"
+    },
+    {
+        "id": 501,
+        "name": "Oshawott",
+        "type": ["Water"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/501.png"
+    },
+    {
+        "id": 502,
+        "name": "Dewott",
+        "type": ["Water"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/502.png"
+    },
+    {
+        "id": 503,
+        "name": "Samurott",
+        "type": ["Water"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/503.png"
+    },
+    {
+        "id": 504,
+        "name": "Patrat",
+        "type": ["Normal"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png"
+    },
+    {
+        "id": 505,
+        "name": "Watchog",
+        "type": ["Normal"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png"
+    },
+    {
+        "id": 506,
+        "name": "Lillipup",
+        "type": ["Normal"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png"
+    },
+    {
+        "id": 507,
+        "name": "Herdier",
+        "type": ["Normal"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png"
+    },
+    {
+        "id": 508,
+        "name": "Stoutland",
+        "type": ["Normal"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png"
+    },
+    {
+        "id": 509,
+        "name": "Purrloin",
+        "type": ["Dark"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png"
+    },
+    {
+        "id": 510,
+        "name": "Liepard",
+        "type": ["Dark"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/510.png"
+    },
+    {
+        "id": 511,
+        "name": "Pansage",
+        "type": ["Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/511.png"
+    },
+    {
+        "id": 512,
+        "name": "Simisage",
+        "type": ["Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png"
+    },
+    {
+        "id": 513,
+        "name": "Pansear",
+        "type": ["Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/513.png"
+    },
+    {
+        "id": 514,
+        "name": "Simisear",
+        "type": ["Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/514.png"
+    },
+    {
+        "id": 515,
+        "name": "Panpour",
+        "type": ["Water"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/515.png"
+    },
+    {
+        "id": 516,
+        "name": "Simipour",
+        "type": ["Water"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png"
+    },
+    {
+        "id": 517,
+        "name": "Munna",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png"
+    },
+    {
+        "id": 518,
+        "name": "Musharna",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/518.png"
+    },
+    {
+        "id": 519,
+        "name": "Pidove",
+        "type": ["Normal", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/519.png"
+    },
+    {
+        "id": 520,
+        "name": "Tranquill",
+        "type": ["Normal", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png"
+    },
+    {
+        "id": 521,
+        "name": "Unfezant",
+        "type": ["Normal", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/521.png"
+    },
+    {
+        "id": 522,
+        "name": "Blitzle",
+        "type": ["Electric"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/522.png"
+    },
+    {
+        "id": 523,
+        "name": "Zebstrika",
+        "type": ["Electric"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/523.png"
+    },
+    {
+        "id": 524,
+        "name": "Roggenrola",
+        "type": ["Rock"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png"
+    },
+    {
+        "id": 525,
+        "name": "Boldore",
+        "type": ["Rock"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/525.png"
+    },
+    {
+        "id": 526,
+        "name": "Gigalith",
+        "type": ["Rock"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/526.png"
+    },
+    {
+        "id": 527,
+        "name": "Woobat",
+        "type": ["Psychic", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/527.png"
+    },
+    {
+        "id": 528,
+        "name": "Swoobat",
+        "type": ["Psychic", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png"
+    },
+    {
+        "id": 529,
+        "name": "Drillbur",
+        "type": ["Ground"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/529.png"
+    },
+    {
+        "id": 530,
+        "name": "Excadrill",
+        "type": ["Ground", "Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/530.png"
+    },
+    {
+        "id": 531,
+        "name": "Audino",
+        "type": ["Normal"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png"
+    },
+    {
+        "id": 532,
+        "name": "Timburr",
+        "type": ["Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png"
+    },
+    {
+        "id": 533,
+        "name": "Gurdurr",
+        "type": ["Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/533.png"
+    },
+    {
+        "id": 534,
+        "name": "Conkeldurr",
+        "type": ["Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png"
+    },
+    {
+        "id": 535,
+        "name": "Tympole",
+        "type": ["Water"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/535.png"
+    },
+    {
+        "id": 536,
+        "name": "Palpitoad",
+        "type": ["Water", "Ground"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/536.png"
+    },
+    {
+        "id": 537,
+        "name": "Seismitoad",
+        "type": ["Water", "Ground"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png"
+    },
+    {
+        "id": 538,
+        "name": "Throh",
+        "type": ["Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/538.png"
+    },
+    {
+        "id": 539,
+        "name": "Sawk",
+        "type": ["Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png"
+    },
+    {
+        "id": 540,
+        "name": "Sewaddle",
+        "type": ["Bug", "Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/540.png"
+    },
+    {
+        "id": 541,
+        "name": "Swadloon",
+        "type": ["Bug", "Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/541.png"
+    },
+    {
+        "id": 542,
+        "name": "Leavanny",
+        "type": ["Bug", "Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/542.png"
+    },
+    {
+        "id": 543,
+        "name": "Venipede",
+        "type": ["Bug", "Poison"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/543.png"
+    },
+    {
+        "id": 544,
+        "name": "Whirlipede",
+        "type": ["Bug", "Poison"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/544.png"
+    },
+    {
+        "id": 545,
+        "name": "Scolipede",
+        "type": ["Bug", "Poison"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/545.png"
+    },
+    {
+        "id": 546,
+        "name": "Cottonee",
+        "type": ["Grass", "Fairy"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/546.png"
+    },
+    {
+        "id": 547,
+        "name": "Whimsicott",
+        "type": ["Grass", "Fairy"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png"
+    },
+    {
+        "id": 548,
+        "name": "petilil",
+        "type": ["Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/548.png"
+    },
+    {
+        "id": 549,
+        "name": "Lilligant",
+        "type": ["Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/549.png"
+    },
+    {
+        "id": 550,
+        "name": "Basculil",
+        "type": ["Water"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png"
+    },
+    {
+        "id": 551,
+        "name": "Sandile",
+        "type": ["Ground", "Dark"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/551.png"
+    },
+    {
+        "id": 552,
+        "name": "Krokorok",
+        "type": ["Ground", "Dark"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/552.png"
+    },
+    {
+        "id": 553,
+        "name": "Krookodile",
+        "type": ["Ground", "Dark"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png"
+    },
+    {
+        "id": 554,
+        "name": "Drumaka",
+        "type": ["Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/554.png"
+    },
+    {
+        "id": 555,
+        "name": "Darmanitan",
+        "type": ["Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png"
+    },
+    {
+        "id": 556,
+        "name": "Maractus",
+        "type": ["Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/556.png"
+    },
+    {
+        "id": 557,
+        "name": "Dwebble",
+        "type": ["Bug", "Rock"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/557.png"
+    },
+    {
+        "id": 558,
+        "name": "Crustle",
+        "type": ["Bug", "Rock"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/558.png"
+    },
+    {
+        "id": 559,
+        "name": "Scraggy",
+        "type": ["Dark", "Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/559.png"
+    },
+    {
+        "id": 560,
+        "name": "Scrafty",
+        "type": ["Dark", "Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/560.png"
+    },
+    {
+        "id": 561,
+        "name": "Sigilyph",
+        "type": ["Psychic", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/561.png"
+    },
+    {
+        "id": 562,
+        "name": "Yamask",
+        "type": ["Ghost"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png"
+    },
+    {
+        "id": 563,
+        "name": "Cofagrigus",
+        "type": ["Ghost"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/563.png"
+    },
+    {
+        "id": 564,
+        "name": "Tirtouga",
+        "type": ["Water", "Rock"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/564.png"
+    },
+    {
+        "id": 565,
+        "name": "Carracosta",
+        "type": ["Water", "Rock"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png"
+    },
+    {
+        "id": 566,
+        "name": "Archen",
+        "type": ["Rock", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png"
+    },
+    {
+        "id": 567,
+        "name": "Archeops",
+        "type": ["Rock", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png"
+    },
+    {
+        "id": 568,
+        "name": "Trubbish",
+        "type": ["Poison"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png"
+    },
+    {
+        "id": 569,
+        "name": "Garbodor",
+        "type": ["Poison"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png"
+    },
+    {
+        "id": 570,
+        "name": "Zorua",
+        "type": ["Dark"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/570.png"
+    },
+    {
+        "id": 571,
+        "name": "Zoroark",
+        "type": ["Dark"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png"
+    },
+    {
+        "id": 572,
+        "name": "Minccino",
+        "type": ["Normal"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png"
+    },
+    {
+        "id": 573,
+        "name": "Cinccino",
+        "type": ["Normal"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png"
+    },
+    {
+        "id": 574,
+        "name": "Gothita",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png"
+    },
+    {
+        "id": 575,
+        "name": "Gothorita",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png"
+    },
+    {
+        "id": 576,
+        "name": "Gothitelle",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png"
+    },
+    {
+        "id": 577,
+        "name": "Solosis",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/577.png"
+    },
+    {
+        "id": 578,
+        "name": "Duosion",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png"
+    },
+    {
+        "id": 579,
+        "name": "Reuniclus",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/579.png"
+    },
+    {
+        "id": 580,
+        "name": "Ducklett",
+        "type": ["Water", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png"
+    },
+    {
+        "id": 581,
+        "name": "Swanna",
+        "type": ["Water", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png"
+    },
+    {
+        "id": 582,
+        "name": "Vanillite",
+        "type": ["Ice"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/582.png"
+    },
+    {
+        "id": 583,
+        "name": "Vanillish",
+        "type": ["Ice"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png"
+    },
+    {
+        "id": 584,
+        "name": "Vanilluxe",
+        "type": ["Ice"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/584.png"
+    },
+    {
+        "id": 585,
+        "name": "Deerling",
+        "type": ["Normal", "Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png"
+    },
+    {
+        "id": 586,
+        "name": "Sawsbuck",
+        "type": ["Normal", "Grass"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png"
+    },
+    {
+        "id": 587,
+        "name": "Emolga",
+        "type": ["Electric", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/587.png"
+    },
+    {
+        "id": 588,
+        "name": "Karrablast",
+        "type": ["Bug"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/588.png"
+    },
+    {
+        "id": 589,
+        "name": "Escavalier",
+        "type": ["Bug", "Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png"
+    },
+    {
+        "id": 590,
+        "name": "Foongus",
+        "type": ["Grass", "Poison"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/590.png"
+    },
+    {
+        "id": 591,
+        "name": "Amoonguss",
+        "type": ["Grass", "Poison"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png"
+    },
+    {
+        "id": 592,
+        "name": "Frillish",
+        "type": ["Water", "Ghost"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png"
+    },
+    {
+        "id": 593,
+        "name": "Jellicent",
+        "type": ["Water", "Ghost"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png"
+    },
+    {
+        "id": 594,
+        "name": "Alomomola",
+        "type": ["Water"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/594.png"
+    },
+    {
+        "id": 595,
+        "name": "Joltik",
+        "type": ["Bug", "Electric"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/595.png"
+    },
+    {
+        "id": 596,
+        "name": "Galvantula",
+        "type": ["Bug", "Electric"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/596.png"
+    },
+    {
+        "id": 597,
+        "name": "Ferroseed",
+        "type": ["Grass", "Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png"
+    },
+    {
+        "id": 598,
+        "name": "Ferrothorn",
+        "type": ["Grass", "Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/598.png"
+    },
+    {
+        "id": 599,
+        "name": "Klink",
+        "type": ["Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/599.png"
+    },
+    {
+        "id": 600,
+        "name": "Klang",
+        "type": ["Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/600.png"
+    },
+    {
+        "id": 601,
+        "name": "Kinklang",
+        "type": ["Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/601.png"
+    },
+    {
+        "id": 602,
+        "name": "Tynamo",
+        "type": ["Electric"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/602.png"
+    },
+    {
+        "id": 603,
+        "name": "Eelektrik",
+        "type": ["Electric"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/603.png"
+    },
+    {
+        "id": 604,
+        "name": "Eelektross",
+        "type": ["Electric"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png"
+    },
+    {
+        "id": 605,
+        "name": "Elgyem",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/605.png"
+    },
+    {
+        "id": 606,
+        "name": "Beheeyem",
+        "type": ["Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png"
+    },
+    {
+        "id": 607,
+        "name": "Litwick",
+        "type": ["Ghost", "Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/607.png"
+    },
+    {
+        "id": 608,
+        "name": "Lampent",
+        "type": ["Ghost", "Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png"
+    },
+    {
+        "id": 609,
+        "name": "Chandelure",
+        "type": ["Ghost", "Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/609.png"
+    },
+    {
+        "id": 610,
+        "name": "Axew",
+        "type": ["Dragon"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png"
+    },
+    {
+        "id": 611,
+        "name": "Fraxure",
+        "type": ["Dragon"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/611.png"
+    },
+    {
+        "id": 612,
+        "name": "Haxorus",
+        "type": ["Dragon"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/612.png"
+    },
+    {
+        "id": 613,
+        "name": "Cubchoo",
+        "type": ["Ice"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/613.png"
+    },
+    {
+        "id": 614,
+        "name": "Beartic",
+        "type": ["Ice"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png"
+    },
+    {
+        "id": 615,
+        "name": "Cryogonal",
+        "type": ["Ice"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/615.png"
+    },
+    {
+        "id": 616,
+        "name": "Shelmet",
+        "type": ["Bug"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png"
+    },
+    {
+        "id": 617,
+        "name": "Accelgor",
+        "type": ["Bug"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png"
+    },
+    {
+        "id": 618,
+        "name": "Stunfisk",
+        "type": ["Ground", "Electric"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/618.png"
+    },
+    {
+        "id": 619,
+        "name": "Mienfoo",
+        "type": ["Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/619.png"
+    },
+    {
+        "id": 620,
+        "name": "Mienshao",
+        "type": ["Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/620.png"
+    },
+    {
+        "id": 621,
+        "name": "Druddigon",
+        "type": ["Dragon"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/621.png"
+    },
+    {
+        "id": 622,
+        "name": "Golett",
+        "type": ["Ground", "Ghost"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/622.png"
+    },
+    {
+        "id": 623,
+        "name": "Golurk",
+        "type": ["Ground", "Ghost"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/623.png"
+    },
+    {
+        "id": 624,
+        "name": "Pawniard",
+        "type": ["Dark", "Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png"
+    },
+    {
+        "id": 625,
+        "name": "Bisharp",
+        "type": ["Dark", "Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png"
+    },
+    {
+        "id": 626,
+        "name": "Bouffalant",
+        "type": ["Normal"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/626.png"
+    },
+    {
+        "id": 627,
+        "name": "Rufflet",
+        "type": ["Normal", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png"
+    },
+    {
+        "id": 628,
+        "name": "Braviary",
+        "type": ["Normal", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/628.png"
+    },
+    {
+        "id": 629,
+        "name": "Vullaby",
+        "type": ["Dark", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/629.png"
+    },
+    {
+        "id": 630,
+        "name": "Mandibuzz",
+        "type": ["Dark", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/630.png"
+    },
+    {
+        "id": 631,
+        "name": "Heatmor",
+        "type": ["Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/631.png"
+    },
+    {
+        "id": 632,
+        "name": "Durant",
+        "type": ["Bug", "Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png"
+    },
+    {
+        "id": 633,
+        "name": "Deino",
+        "type": ["Dark", "Dragon"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/633.png"
+    },
+    {
+        "id": 634,
+        "name": "Zweilous",
+        "type": ["Dark", "Dragon"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/634.png"
+    },
+    {
+        "id": 635,
+        "name": "Hydreigon",
+        "type": ["Dark", "Dragon"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png"
+    },
+    {
+        "id": 636,
+        "name": "Larvesta",
+        "type": ["Bug", "Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/636.png"
+    },
+    {
+        "id": 637,
+        "name": "Volcarona",
+        "type": ["Bug", "Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/637.png"
+    },
+    {
+        "id": 638,
+        "name": "Cobalion",
+        "type": ["Steel", "Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png"
+    },
+    {
+        "id": 639,
+        "name": "Terrakion",
+        "type": ["Rock", "Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/639.png"
+    },
+    {
+        "id": 640,
+        "name": "Virizion",
+        "type": ["Grass", "Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png"
+    },
+    {
+        "id": 641,
+        "name": "Tornadus",
+        "type": ["Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png"
+    },
+    {
+        "id": 642,
+        "name": "Thundurus",
+        "type": ["Electric", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/642.png"
+    },
+    {
+        "id": 643,
+        "name": "Reshiram",
+        "type": ["Dragon", "Fire"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png"
+    },
+    {
+        "id": 644,
+        "name": "Zekrom",
+        "type": ["Dragon", "Electric"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/644.png"
+    },
+    {
+        "id": 645,
+        "name": "Landorus",
+        "type": ["Ground", "Flying"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png"
+    },
+    {
+        "id": 646,
+        "name": "Kyurem",
+        "type": ["Dragon", "Ice"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/646.png"
+    },
+    {
+        "id": 647,
+        "name": "Keldeo",
+        "type": ["Water", "Fighting"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/647.png"
+    },
+    {
+        "id": 648,
+        "name": "Meloetta",
+        "type": ["Normal", "Psychic"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png"
+    },
+    {
+        "id": 649,
+        "name": "Genesect",
+        "type": ["Bug", "Steel"],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png"
+    }
+]
